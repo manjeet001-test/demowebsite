@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="royal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jamwal — Heritage, History, Culture &amp; Family Legacy</title>
+  <meta
+    name="description"
+    content="An interactive chronicle of the Jamwal surname: Suryavanshi lineage, Duggar &amp; Jammu history, Dogra culture, Pahari arts, and enduring martial and public legacy."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Particle Canvas -->
+  <canvas id="emberCanvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand">
+        <span class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="28" height="28" fill="none">
+            <circle cx="20" cy="20" r="10" stroke="currentColor" stroke-width="2" />
+            <circle cx="20" cy="20" r="4" fill="currentColor" />
+            <path d="M20 2V8M20 32V38M2 20H8M32 20H38M7.3 7.3L11.5 11.5M28.5 28.5L32.7 32.7M32.7 7.3L28.5 11.5M11.5 28.5L7.3 32.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>JAMWAL</strong>
+          <small>Suryavanshi · Duggar</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#heritage" class="nav-link">Heritage</a></li>
+        <li><a href="#history" class="nav-link">History</a></li>
+        <li><a href="#culture" class="nav-link">Culture</a></li>
+        <li><a href="#legacy" class="nav-link">Legacy</a></li>
+        <li><a href="#quiz" class="nav-link">Chronicle Quiz</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Switch visual theme"
+          title="Toggle Royal Night / Warm Parchment theme"
+        >
+          <span class="theme-icon" id="themeIcon" aria-hidden="true">☀</span>
+          <span class="theme-label" id="themeLabel">Parchment</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="dot"></span>
+            Suryavanshi Dogra Rajput Chronicle
+          </div>
+          <h1 class="hero-title reveal">
+            The House of <span class="gold-text">Jamwal</span>
+          </h1>
+          <p class="hero-subtitle reveal">
+            From the legendary banks of the Tawi River in <em>Jambupura</em> to the Himalayan summits
+            of the Dogra Empire — explore the lineage, resilience, sacred traditions, and enduring
+            legacy of Jammu’s historic ruling clan.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#heritage" class="btn btn-primary">Explore Lineage</a>
+            <a href="#history" class="btn btn-outline">Walk the Timeline</a>
+          </div>
+
+          <div class="hero-stats reveal" aria-label="Historical highlights">
+            <div class="stat-card">
+              <span class="stat-value" data-count="1822">0</span>
+              <span class="stat-label">Raj Tilak at Jia Pota Ghat</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" data-count="1846">0</span>
+              <span class="stat-label">Founding of J&amp;K Princely State</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" data-count="4">0</span>
+              <span class="stat-label">Allied Dogra Offshoot Clans</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="crest-stage" id="crestStage">
+            <div class="crest-halo"></div>
+            <svg class="surya-crest" viewBox="0 0 360 360" fill="none">
+              <defs>
+                <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#FFE680" />
+                  <stop offset="55%" stop-color="#D4AF37" />
+                  <stop offset="100%" stop-color="#8A6216" />
+                </radialGradient>
+                <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#7D1B22" />
+                  <stop offset="100%" stop-color="#3B0B0E" />
+                </linearGradient>
+              </defs>
+
+              <!-- Outer rotating ring -->
+              <g class="crest-ring-outer">
+                <circle cx="180" cy="180" r="154" stroke="rgba(212,175,55,0.35)" stroke-width="1.5" stroke-dasharray="6 8" />
+                <circle cx="180" cy="180" r="138" stroke="rgba(212,175,55,0.55)" stroke-width="1" />
+              </g>
+
+              <!-- Sun rays -->
+              <g class="crest-rays" stroke="url(#sunCore)" stroke-width="2.5" stroke-linecap="round">
+                <line x1="180" y1="22" x2="180" y2="54" />
+                <line x1="180" y1="306" x2="180" y2="338" />
+                <line x1="22" y1="180" x2="54" y2="180" />
+                <line x1="306" y1="180" x2="338" y2="180" />
+                <line x1="68" y1="68" x2="91" y2="91" />
+                <line x1="269" y1="269" x2="292" y2="292" />
+                <line x1="292" y1="68" x2="269" y2="91" />
+                <line x1="91" y1="269" x2="68" y2="292" />
+                <line x1="119" y1="34" x2="132" y2="63" />
+                <line x1="228" y1="297" x2="241" y2="326" />
+                <line x1="34" y1="241" x2="63" y2="228" />
+                <line x1="297" y1="132" x2="326" y2="119" />
+                <line x1="241" y1="34" x2="228" y2="63" />
+                <line x1="132" y1="297" x2="119" y2="326" />
+                <line x1="34" y1="119" x2="63" y2="132" />
+                <line x1="297" y1="228" x2="326" y2="241" />
+              </g>
+
+              <!-- Inner shield & Surya -->
+              <circle cx="180" cy="180" r="96" fill="url(#shieldGrad)" stroke="#D4AF37" stroke-width="3" />
+              <circle cx="180" cy="180" r="82" stroke="rgba(241,208,110,0.4)" stroke-width="1" />
+
+              <!-- Stylized Sun Face / Solar Emblem -->
+              <circle cx="180" cy="156" r="28" fill="url(#sunCore)" />
+              <circle cx="180" cy="156" r="36" stroke="#F1D06E" stroke-width="1.2" stroke-dasharray="3 4" />
+
+              <!-- Crossed Sabers & Shivalik Peaks -->
+              <path d="M118 220 L156 184 L180 202 L208 176 L242 220 Z" fill="rgba(212,175,55,0.22)" stroke="#F1D06E" stroke-width="1.5" />
+              <path d="M135 232 L225 184" stroke="#F1D06E" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M225 232 L135 184" stroke="#F1D06E" stroke-width="2.5" stroke-linecap="round" />
+              <text x="180" y="252" text-anchor="middle" fill="#F1D06E" font-family="Cinzel, serif" font-size="13" letter-spacing="3">DUGGAR</text>
+            </svg>
+            <div class="crest-caption">
+              <span>Surya · Tawi · Duggar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mountain & River SVG Divider -->
+      <div class="hero-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path
+            d="M0,78 L160,34 L310,66 L480,18 L660,72 L830,26 L1010,68 L1190,22 L1340,62 L1440,40 L1440,110 L0,110 Z"
+            fill="var(--bg-elevated)"
+            opacity="0.45"
+          />
+          <path
+            d="M0,92 C240,56 420,104 720,76 C1020,48 1220,96 1440,68 L1440,110 L0,110 Z"
+            fill="var(--bg-surface)"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Heritage & Lineage Section -->
+    <section id="heritage" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Origins &amp; Ancestry</span>
+          <h2>Heritage &amp; Suryavanshi Lineage</h2>
+          <p>
+            Select any node in the traditional chronicle below to trace how the Jamwal surname
+            emerged from Solar Dynasty roots into the ruling house of Jammu and its allied Dogra clans.
+          </p>
+        </div>
+
+        <div class="lineage-grid">
+          <div class="lineage-map reveal" role="tablist" aria-label="Jamwal Lineage Nodes">
+            <button class="lineage-node active" data-node="suryavansh" role="tab" aria-selected="true">
+              <span class="node-step">01</span>
+              <span class="node-title">Suryavanshi Roots</span>
+              <span class="node-sub">Ikshvaku · Kusha · Bharadwaj Gotra</span>
+            </button>
+            <button class="lineage-node" data-node="agnigarv" role="tab" aria-selected="false">
+              <span class="node-step">02</span>
+              <span class="node-title">Northern Migration</span>
+              <span class="node-sub">Raja Agnigarv &amp; Shivalik Foothills</span>
+            </button>
+            <button class="lineage-node" data-node="jambulochan" role="tab" aria-selected="false">
+              <span class="node-step">03</span>
+              <span class="node-title">Founding of Jammu</span>
+              <span class="node-sub">Raja Jambu Lochan &amp; Bahu Lochan</span>
+            </button>
+            <button class="lineage-node" data-node="jamwal" role="tab" aria-selected="false">
+              <span class="node-step">04</span>
+              <span class="node-title">The Jamwal Clan &amp; "Mian"</span>
+              <span class="node-sub">Toponymic Name &amp; Royal Honorific</span>
+            </button>
+            <button class="lineage-node" data-node="branches" role="tab" aria-selected="false">
+              <span class="node-step">05</span>
+              <span class="node-title">Allied Dogra Branches</span>
+              <span class="node-sub">Jasrotia · Mankotia · Sambyal · Minhas</span>
+            </button>
+          </div>
+
+          <article class="lineage-detail reveal" id="lineageDetail" aria-live="polite">
+            <!-- Populated dynamically by script.js -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive History Timeline -->
+    <section id="history" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Chronicles of Duggar</span>
+          <h2>History Through the Ages</h2>
+          <p>
+            Filter by historical period or step through key milestones that shaped Jammu,
+            the Dogra Empire, and modern Indian history.
+          </p>
+        </div>
+
+        <div class="timeline-controls reveal">
+          <div class="filter-pills" role="group" aria-label="Filter timeline by era">
+            <button class="pill active" data-era="all">All Eras</button>
+            <button class="pill" data-era="founding">Founding &amp; Hills</button>
+            <button class="pill" data-era="resistance">Defiance &amp; Rise</button>
+            <button class="pill" data-era="empire">Dogra Dynasty</button>
+            <button class="pill" data-era="modern">1947 &amp; Accession</button>
+          </div>
+
+          <div class="timeline-nav">
+            <button class="icon-btn" id="prevMilestone" type="button" aria-label="Previous milestone">←</button>
+            <span class="timeline-counter" id="timelineCounter">1 / 6</span>
+            <button class="icon-btn" id="nextMilestone" type="button" aria-label="Next milestone">→</button>
+          </div>
+        </div>
+
+        <div class="timeline-layout reveal">
+          <div class="timeline-rail" id="timelineRail" role="list">
+            <!-- Populated by JS -->
+          </div>
+          <div class="timeline-spotlight" id="timelineSpotlight" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Culture, Faith & Traditions -->
+    <section id="culture" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Sacred &amp; Artistic Soul</span>
+          <h2>Dogra Culture, Faith &amp; Traditions</h2>
+          <p>
+            Beyond statecraft and valor, Jamwal patronage nurtured temples, miniature painting,
+            sacred Navratri devotion, and the folk rhythms of Duggar.
+          </p>
+        </div>
+
+        <!-- Interactive Culture Tabs -->
+        <div class="culture-tabs reveal" role="tablist" aria-label="Cultural pillars">
+          <button class="tab-btn active" data-culture="kuldevi" role="tab" aria-selected="true">
+            Bawe Wali Mata (Kuldevi)
+          </button>
+          <button class="tab-btn" data-culture="pahari" role="tab" aria-selected="false">
+            Pahari Miniature Art
+          </button>
+          <button class="tab-btn" data-culture="folk" role="tab" aria-selected="false">
+            Kud, Dogri &amp; Festivals
+          </button>
+          <button class="tab-btn" data-culture="temples" role="tab" aria-selected="false">
+            City of Temples
+          </button>
+        </div>
+
+        <div class="culture-panel reveal" id="culturePanel" aria-live="polite">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Interactive Flip Cards: Dogra & Jamwal Glossary -->
+        <div class="glossary-header reveal">
+          <h3>Cultural Lexicon <span class="hint">(Click or press Enter on any card to reveal)</span></h3>
+        </div>
+        <div class="flip-grid reveal" id="flipGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Family Legacy & Notable Figures -->
+    <section id="legacy" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Hall of Distinction</span>
+          <h2>Enduring Family Legacy</h2>
+          <p>
+            Search or filter notable monarchs, military commanders, statesmen, artists, and athletes
+            who carried the Jamwal and Dogra heritage forward.
+          </p>
+        </div>
+
+        <div class="legacy-toolbar reveal">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              type="search"
+              id="legacySearch"
+              placeholder="Search by name, role, or era (e.g. Uri, Everest, Dogri)..."
+              aria-label="Search notable figures"
+            />
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter notable figures by category">
+            <button class="pill active" data-category="all">All</button>
+            <button class="pill" data-category="royalty">Royalty &amp; Statesmen</button>
+            <button class="pill" data-category="military">Military &amp; Valor</button>
+            <button class="pill" data-category="arts">Arts, Cinema &amp; Sports</button>
+          </div>
+        </div>
+
+        <div class="legacy-grid" id="legacyGrid">
+          <!-- Populated dynamically -->
+        </div>
+        <p class="empty-state hidden" id="legacyEmpty">
+          No historical or contemporary figures matched your filter. Try clearing the search box.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Chronicle Quiz -->
+    <section id="quiz" class="section section-surface">
+      <div class="container">
+        <div class="quiz-card reveal">
+          <div class="quiz-header">
+            <span class="section-tag">Interactive Check</span>
+            <h2>Test Your Duggar &amp; Jamwal Knowledge</h2>
+            <p>Four quick questions drawn from the chronicles above.</p>
+          </div>
+          <div id="quizContainer" class="quiz-body">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detail Modal for Notable Figures -->
+  <div class="modal-backdrop hidden" id="figureModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close biography modal">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>House of Jamwal</strong>
+        <p>An interactive tribute to Dogra Rajput heritage, Jammu’s history, and the Duggar cultural legacy.</p>
+      </div>
+      <a href="#hero" class="btn btn-outline btn-sm">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
