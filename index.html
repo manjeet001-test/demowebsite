@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRESTLINE — Bold Outdoor & Alpine Expeditions</title>
+  <meta name="description" content="Small-group guided expeditions across Patagonia, Lofoten, the Dolomites, Utah Canyons, Iceland Highlands, and Fiordland. Built for travelers who go beyond the paved map." />
+  <meta name="author" content="Mr. Manjeet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Strip -->
+  <div class="topo-strip">
+    <div class="container topo-strip__inner">
+      <span class="mono-tag">2026 / 2027 EXPEDITION CALENDAR OPEN</span>
+      <span class="topo-strip__sep" aria-hidden="true">•</span>
+      <span>Small-group departures capped at 10 travelers · Guided by IFMGA &amp; WFR leaders</span>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Crestline Expeditions Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#E85D2A" />
+          <path d="M7 26L15.5 11L21 20L24.5 14.5L29 26H7Z" fill="#0E1A16" />
+          <path d="M15.5 11L18.5 16L15.5 18L12.5 16L15.5 11Z" fill="#F6F4EF" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">CRESTLINE</span>
+          <span class="brand-sub">EXPEDITIONS</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#destinations">Destinations</a>
+        <a href="#featured">Flagship Route</a>
+        <a href="#why-us">Expedition Ethos</a>
+        <a href="#field-notes">Field Notes</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="saved-btn" id="openSavedBtn" type="button" aria-label="Open saved expeditions">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+          </svg>
+          <span>Saved</span>
+          <span class="saved-count" id="savedCount">0</span>
+        </button>
+        <button class="btn btn-primary btn-sm" id="headerBookBtn" type="button">Plan Your Trip</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#destinations">Destinations</a>
+      <a href="#featured">Flagship Route</a>
+      <a href="#why-us">Expedition Ethos</a>
+      <a href="#field-notes">Field Notes</a>
+      <button class="btn btn-primary" id="mobileBookBtn" type="button">Plan Your Trip</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/images/hero-alpine.jpg" alt="Backpackers overlooking a misty alpine ridge at golden hour" />
+        <div class="hero-scrim"></div>
+        <svg class="hero-topo" viewBox="0 0 1440 700" fill="none" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M-40 520C180 460 320 590 540 500C760 410 920 540 1160 440C1320 370 1400 410 1500 380" stroke="rgba(246,244,239,0.09)" stroke-width="1.5" />
+          <path d="M-40 590C220 530 390 640 610 560C830 480 980 600 1210 510C1360 450 1420 480 1500 450" stroke="rgba(246,244,239,0.07)" stroke-width="1.5" />
+          <path d="M-40 650C260 600 440 680 680 610C900 540 1050 650 1280 570C1400 530 1450 550 1500 530" stroke="rgba(232,93,42,0.18)" stroke-width="1.5" />
+        </svg>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span class="mono-tag">LAT 50.9423° S · LON 73.4068° W · ELEV 2,884M</span>
+        </div>
+
+        <h1 class="hero-title">
+          GO BEYOND<br />
+          <span>THE PAVED MAP.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Handcrafted trekking, fjord, and canyon expeditions for travelers who measure a journey in ridge lines crossed, backcountry huts, and unforgettable horizons.
+        </p>
+
+        <!-- Interactive Search Bar -->
+        <form class="search-dock" id="heroSearchForm" role="search">
+          <div class="search-field">
+            <label for="searchKeyword">Where to?</label>
+            <input type="text" id="searchKeyword" placeholder="Patagonia, Dolomites, Canyons..." autocomplete="off" />
+          </div>
+          <div class="search-divider" aria-hidden="true"></div>
+          <div class="search-field">
+            <label for="searchTerrain">Terrain</label>
+            <select id="searchTerrain">
+              <option value="all">All Terrains</option>
+              <option value="alpine">Alpine Peaks</option>
+              <option value="arctic">Fjords &amp; Coast</option>
+              <option value="canyon">Desert Canyons</option>
+              <option value="volcanic">Volcanic Highlands</option>
+            </select>
+          </div>
+          <div class="search-divider" aria-hidden="true"></div>
+          <div class="search-field">
+            <label for="searchDuration">Duration</label>
+            <select id="searchDuration">
+              <option value="all">Any Length</option>
+              <option value="short">5–7 Days</option>
+              <option value="medium">8–10 Days</option>
+              <option value="long">11+ Days</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary search-submit">
+            <span>Find Expeditions</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </button>
+        </form>
+
+        <!-- Metrics Strip -->
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-value">18</span>
+            <span class="metric-label">Wilderness Regions</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">10 MAX</span>
+            <span class="metric-label">Explorers Per Group</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">4.96★</span>
+            <span class="metric-label">Verified Field Rating</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">100%</span>
+            <span class="metric-label">Local Mountain Guides</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Destinations & Packages -->
+    <section class="section section-light" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">CURATED EXPEDITIONS</span>
+            <h2 class="section-title">CHOOSE YOUR NEXT TERRAIN</h2>
+          </div>
+          <p class="section-lead">
+            Every route pairs raw backcountry trails with thoughtfully chosen eco-lodges, alpine refugios, and private logistics—so you focus purely on the trail ahead.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Controls -->
+        <div class="filter-toolbar">
+          <div class="filter-pills" role="tablist" aria-label="Filter destinations by terrain">
+            <button class="filter-pill is-active" data-filter="all" type="button">All Routes</button>
+            <button class="filter-pill" data-filter="alpine" type="button">Alpine Peaks</button>
+            <button class="filter-pill" data-filter="arctic" type="button">Fjords &amp; Coast</button>
+            <button class="filter-pill" data-filter="canyon" type="button">Desert Canyons</button>
+            <button class="filter-pill" data-filter="volcanic" type="button">Volcanic Highlands</button>
+          </div>
+
+          <div class="filter-sort">
+            <label for="sortSelect" class="sr-only">Sort expeditions</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="duration-asc">Duration: Shortest First</option>
+            </select>
+            <button class="btn-reset" id="resetFiltersBtn" type="button" hidden>Reset</button>
+          </div>
+        </div>
+
+        <!-- Results Status -->
+        <p class="results-status" id="resultsStatus" aria-live="polite"></p>
+
+        <!-- Destination Grid -->
+        <div class="destinations-grid" id="destinationsGrid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No expeditions match that exact filter</h3>
+          <p>Try broadening your terrain or duration filter to explore all active departure routes.</p>
+          <button class="btn btn-dark" id="emptyResetBtn" type="button">Show All Expeditions</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Expedition Spotlight -->
+    <section class="section section-dark" id="featured">
+      <div class="container spotlight-grid">
+        <div class="spotlight-visual">
+          <div class="spotlight-frame">
+            <img src="assets/images/dest-patagonia.jpg" alt="Granite towers and turquoise glacial lake in Patagonia" />
+            <div class="spotlight-badge">
+              <span class="mono-tag">SIGNATURE 2026</span>
+              <strong>PATAGONIA GRANITE TRAVERSE</strong>
+            </div>
+          </div>
+          <div class="elevation-card">
+            <div class="elevation-card__head">
+              <span class="mono-tag">TRAIL PROFILE</span>
+              <span class="mono-tag">10 DAYS · 94 KM</span>
+            </div>
+            <svg class="elevation-svg" viewBox="0 0 320 74" fill="none" aria-hidden="true">
+              <path d="M4 64 L42 52 L82 28 L120 44 L168 12 L212 36 L262 18 L316 58" stroke="#E85D2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M4 64 L42 52 L82 28 L120 44 L168 12 L212 36 L262 18 L316 58 L316 72 L4 72 Z" fill="url(#elevGrad)" />
+              <defs>
+                <linearGradient id="elevGrad" x1="160" y1="12" x2="160" y2="72" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#E85D2A" stop-opacity="0.35" />
+                  <stop offset="1" stop-color="#E85D2A" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="elevation-stats">
+              <span>Max Pass: <strong>1,240m</strong></span>
+              <span>Gain: <strong>+4,120m</strong></span>
+              <span>Grade: <strong>Challenging</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="spotlight-body">
+          <span class="section-kicker">FLAGSHIP EXPEDITION</span>
+          <h2 class="section-title section-title--light">
+            ACROSS GRANITE SPIRES &amp; SOUTHERN ICE FIELDS
+          </h2>
+          <p class="spotlight-copy">
+            Trek from the wind-carved French Valley beneath the Cuernos del Paine to private estancia trails far from crowded viewpoints. Each evening ends beside wood-fired hearths with regional Patagonian cuisine.
+          </p>
+
+          <!-- Interactive Detail Tabs -->
+          <div class="spotlight-tabs" role="tablist">
+            <button class="s-tab is-active" data-tab="route" type="button">Route Highlights</button>
+            <button class="s-tab" data-tab="camps" type="button">Eco-Refugios</button>
+            <button class="s-tab" data-tab="gear" type="button">Gear &amp; Support</button>
+          </div>
+
+          <div class="spotlight-panel" id="spotlightPanel">
+            <ul class="check-list">
+              <li>Guided crossing of John Gardner Pass overlooking the Southern Patagonian Ice Field</li>
+              <li>Private Zodiac boat approach to Grey Glacier terminal wall</li>
+              <li>Sunrise ascent to Mirador Las Torres ahead of day-hiker crowds</li>
+            </ul>
+          </div>
+
+          <div class="spotlight-cta-row">
+            <button class="btn btn-primary" id="spotlightInspectBtn" type="button">Explore Full 10-Day Itinerary</button>
+            <button class="btn btn-outline-light" id="spotlightBookBtn" type="button">Reserve Spot · $4,290</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Crestline / Expedition Ethos -->
+    <section class="section section-topo" id="why-us">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-kicker">WHY TRAVEL WITH CRESTLINE</span>
+          <h2 class="section-title">BUILT FOR REAL TRAIL MILES</h2>
+          <p class="section-lead">
+            No cattle-car tour buses or cookie-cutter hotels. We engineer small-footprint wilderness trips with unmatched safety and access.
+          </p>
+        </div>
+
+        <div class="ethos-grid">
+          <article class="ethos-card">
+            <div class="ethos-icon">01</div>
+            <h3>Certified Alpine Leadership</h3>
+            <p>Every departure is led by bilingual IFMGA mountain guides and Wilderness First Responders carrying satellite telemetry.</p>
+          </article>
+          <article class="ethos-card">
+            <div class="ethos-icon">02</div>
+            <h3>Off-Peak Trail Windows</h3>
+            <p>We time hut bookings and trailhead starts for golden hour solitude—giving you iconic ridges without the traffic.</p>
+          </article>
+          <article class="ethos-card">
+            <div class="ethos-icon">03</div>
+            <h3>Basecamp Comfort</h3>
+            <p>Hot showers, locally sourced trail provisions, and architect-designed mountain lodges or timber fjord cabins.</p>
+          </article>
+          <article class="ethos-card">
+            <div class="ethos-icon">04</div>
+            <h3>Leave Zero Trace+</h3>
+            <p>5% of every booking funds regional trail stewardship, native reforestation, and local porter &amp; ranger cooperatives.</p>
+          </article>
+        </div>
+
+        <div class="founder-bar">
+          <div>
+            <span class="mono-tag">FOUNDER &amp; OWNER</span>
+            <h3>Led by Mr. Manjeet</h3>
+            <p>Crestline Expeditions is owned and directed by Mr. Manjeet, dedicated to authentic wilderness routes, trusted local mountain leadership, and unforgettable small-group journeys.</p>
+          </div>
+          <span class="founder-badge">OWNER · MR. MANJEET</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Field Notes / Stories -->
+    <section class="section section-light" id="field-notes">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">DISPATCHES FROM THE TRAIL</span>
+            <h2 class="section-title">FIELD NOTES &amp; GEAR REPORTS</h2>
+          </div>
+          <p class="section-lead">
+            Stories, terrain briefings, and packing wisdom straight from our expedition leaders in the field.
+          </p>
+        </div>
+
+        <div class="notes-grid" id="notesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Expedition Readiness Banner -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <div>
+          <span class="mono-tag">CUSTOM &amp; PRIVATE DEPARTURES</span>
+          <h2>READY TO CHART A PRIVATE ROUTE FOR YOUR CREW?</h2>
+          <p>Tell us your dates, pace, and dream terrain—our route architects will build a bespoke expedition brief within 24 hours.</p>
+        </div>
+        <button class="btn btn-primary btn-lg" id="bannerBookBtn" type="button">Request Custom Brief</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#E85D2A" />
+            <path d="M7 26L15.5 11L21 20L24.5 14.5L29 26H7Z" fill="#0E1A16" />
+            <path d="M15.5 11L18.5 16L15.5 18L12.5 16L15.5 11Z" fill="#F6F4EF" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">CRESTLINE</span>
+            <span class="brand-sub">EXPEDITIONS</span>
+          </div>
+        </a>
+        <p class="footer-desc">
+          Small-group adventure &amp; alpine travel agency crafting bold outdoor journeys across six continents. Owned by Mr. Manjeet.
+        </p>
+        <p class="mono-tag footer-hq">OWNER: MR. MANJEET · BOZEMAN, MT · PATAGONIA</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Expeditions</h4>
+        <a href="#destinations">All Destinations</a>
+        <a href="#featured">Patagonia Traverse</a>
+        <a href="#field-notes">Field Notes</a>
+        <a href="#why-us">Safety &amp; Guides</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Traveler Care</h4>
+        <button type="button" class="footer-link-btn" id="footerSavedLink">Saved Shortlist</button>
+        <button type="button" class="footer-link-btn" id="footerBookLink">Booking Inquiry</button>
+        <a href="#why-us">Gear Checklists</a>
+        <a href="#why-us">Stewardship Pledge</a>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Get Trail Releases</h4>
+        <p>First access to seasonal hut permits, new routes, and expedition dispatches.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input type="email" id="newsletterEmail" placeholder="you@trailmail.com" required />
+          <button type="submit" class="btn btn-primary">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Crestline Expeditions · Owned by Mr. Manjeet. All rights reserved.</span>
+      <span class="mono-tag">ALL TRAILS VERIFIED · GPS LOGGED</span>
+    </div>
+  </footer>
+
+  <!-- Itinerary / Destination Detail Modal -->
+  <div class="modal-backdrop" id="itineraryModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card modal-card--wide">
+      <button class="modal-close" type="button" data-close-modal="itineraryModal" aria-label="Close modal">✕</button>
+      <div id="itineraryModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Field Note Reader Modal -->
+  <div class="modal-backdrop" id="noteModal" hidden role="dialog" aria-modal="true" aria-labelledby="noteModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal="noteModal" aria-label="Close modal">✕</button>
+      <div id="noteModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Booking Inquiry Modal -->
+  <div class="modal-backdrop" id="bookingModal" hidden role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal="bookingModal" aria-label="Close modal">✕</button>
+      <div class="booking-header">
+        <span class="section-kicker">RESERVE YOUR EXPEDITION</span>
+        <h2 id="bookingModalTitle">PLAN YOUR DEPARTURE</h2>
+        <p>Lock in a small-group spot or request custom dates. Zero deposit required to inquire.</p>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-group">
+          <label for="bookingTrip">Select Expedition</label>
+          <select id="bookingTrip" required></select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingMonth">Preferred Departure</label>
+            <select id="bookingMonth" required>
+              <option value="March 2027">March 2027 (Shoulder Season)</option>
+              <option value="June 2027">June 2027 (Peak Alpine)</option>
+              <option value="August 2027">August 2027 (High Summer)</option>
+              <option value="October 2027">October 2027 (Autumn Colors)</option>
+              <option value="Custom Private Dates">Custom Private Dates</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingGuests">Travelers</label>
+            <div class="stepper">
+              <button type="button" id="guestsMinus" aria-label="Decrease travelers">−</button>
+              <input type="number" id="bookingGuests" value="2" min="1" max="10" readonly />
+              <button type="button" id="guestsPlus" aria-label="Increase travelers">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingName">Full Name</label>
+            <input type="text" id="bookingName" placeholder="Alex Mercer" required />
+          </div>
+          <div class="form-group">
+            <label for="bookingEmail">Email Address</label>
+            <input type="email" id="bookingEmail" placeholder="alex@example.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="bookingGear" />
+            <span>Include Pro Technical Gear Kit (+$180 / person — poles, crampons &amp; storm shell)</span>
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label for="bookingNotes">Trail Experience or Special Requests</label>
+          <textarea id="bookingNotes" rows="3" placeholder="Tell us about recent hikes, dietary needs, or private group requests..."></textarea>
+        </div>
+
+        <div class="booking-summary">
+          <div>
+            <span class="mono-tag">ESTIMATED EXPEDITION TOTAL</span>
+            <strong class="booking-total" id="bookingTotal">$0</strong>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Submit Inquiry</button>
+        </div>
+      </form>
+
+      <div class="booking-success" id="bookingSuccess" hidden>
+        <div class="success-badge">✓ INQUIRY LOGGED</div>
+        <h3>Your Expedition Brief Is Underway</h3>
+        <p id="bookingSuccessText"></p>
+        <button type="button" class="btn btn-dark" data-close-modal="bookingModal">Back to Expeditions</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Trips Slide-over Drawer -->
+  <aside class="drawer-backdrop" id="savedDrawer" hidden aria-label="Saved Expeditions Drawer">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <span class="mono-tag">EXPEDITION SHORTLIST</span>
+          <h3>Saved Routes</h3>
+        </div>
+        <button class="modal-close modal-close--static" type="button" id="closeSavedBtn" aria-label="Close saved drawer">✕</button>
+      </div>
+      <div class="drawer-body" id="savedList"></div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
