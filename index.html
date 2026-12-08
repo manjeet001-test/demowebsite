@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manjeet Tour &amp; Travel — Explore Incredible India</title>
+  <meta name="description" content="Manjeet Tour & Travel crafts bespoke holidays across Incredible India — Kashmir, Goa, Kerala, Rajasthan, Ladakh, and Varanasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Manjeet Tour and Travel Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none">
+            <circle cx="18" cy="18" r="17" fill="#D97724" stroke="#F6BD60" stroke-width="1.5"/>
+            <path d="M9 24 L15.5 13 L20 19.5 L23 15 L27 24 Z" fill="#FFF8EC"/>
+            <circle cx="24" cy="11.5" r="2.2" fill="#F6BD60"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Manjeet</strong>
+          <small>Tour &amp; Travel</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#destinations" class="nav-link">Destinations</a>
+        <a href="#packages" class="nav-link">Packages</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Plan My Trip</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#destinations" class="mobile-link">Destinations</a>
+      <a href="#packages" class="mobile-link">Packages</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#contact" class="btn btn-primary mobile-cta">Plan My Trip</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-backdrop">
+        <img src="assets/hero-india.svg" alt="Golden hour view of the Taj Mahal and reflecting pool in India" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Curated Journeys Across Bharat Since 2010
+        </div>
+        <h1 class="hero-title">
+          Explore <span>Incredible India</span>
+        </h1>
+        <p class="hero-subtitle">
+          From snow-draped valleys of Kashmir and golden dunes of Rajasthan to emerald backwaters of Kerala and sun-kissed shores of Goa — travel thoughtfully with local experts.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#packages" class="btn btn-primary btn-lg">Explore Tour Packages</a>
+          <a href="#destinations" class="btn btn-glass btn-lg">Browse Destinations</a>
+        </div>
+
+        <!-- Quick Trip Finder -->
+        <form class="trip-finder" id="tripFinderForm" aria-label="Quick Package Search">
+          <div class="finder-field">
+            <label for="finderDestination">Destination</label>
+            <select id="finderDestination" name="destination">
+              <option value="all">All of India</option>
+              <option value="kashmir">Kashmir</option>
+              <option value="goa">Goa</option>
+              <option value="kerala">Kerala</option>
+              <option value="rajasthan">Rajasthan</option>
+              <option value="ladakh">Ladakh</option>
+              <option value="varanasi">Varanasi &amp; Golden Triangle</option>
+            </select>
+          </div>
+          <div class="finder-field">
+            <label for="finderDuration">Duration</label>
+            <select id="finderDuration" name="duration">
+              <option value="any">Any Duration</option>
+              <option value="short">3 – 4 Days</option>
+              <option value="medium">5 – 6 Days</option>
+              <option value="long">7+ Days</option>
+            </select>
+          </div>
+          <div class="finder-field">
+            <label for="finderTravelers">Travelers</label>
+            <select id="finderTravelers" name="travelers">
+              <option value="2 Adults">2 Adults (Couple)</option>
+              <option value="4 Adults">4 Adults (Family)</option>
+              <option value="6+ Group">6+ Group Tour</option>
+              <option value="Solo">Solo Explorer</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-accent finder-submit">Find Packages</button>
+        </form>
+
+        <div class="hero-stats" aria-label="Company Highlights">
+          <div class="stat-item">
+            <strong>12,000+</strong>
+            <span>Happy Travelers</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <strong>50+</strong>
+            <span>Curated Routes</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <strong>4.9 / 5</strong>
+            <span>Verified Rating</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <strong>24/7</strong>
+            <span>On-Trip Concierge</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DESTINATION CARDS -->
+    <section class="section destinations-section" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Handpicked Regions</span>
+          <h2 class="section-title">Iconic Destinations of India</h2>
+          <p class="section-desc">
+            Every region of India tells a different story. Filter by travel style and discover where your next unforgettable journey begins.
+          </p>
+        </div>
+
+        <div class="filter-pills" role="tablist" aria-label="Filter destinations by category">
+          <button class="pill active" data-dest-filter="all" role="tab" aria-selected="true">All Destinations</button>
+          <button class="pill" data-dest-filter="mountains" role="tab" aria-selected="false">Mountains</button>
+          <button class="pill" data-dest-filter="beaches" role="tab" aria-selected="false">Beaches</button>
+          <button class="pill" data-dest-filter="backwaters" role="tab" aria-selected="false">Backwaters</button>
+          <button class="pill" data-dest-filter="heritage" role="tab" aria-selected="false">Heritage</button>
+          <button class="pill" data-dest-filter="spiritual" role="tab" aria-selected="false">Spiritual</button>
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+          <!-- Kashmir -->
+          <article class="dest-card" data-category="mountains" data-dest="kashmir">
+            <div class="dest-media">
+              <img src="assets/dest-kashmir.svg" alt="Shikara boat on Dal Lake with snow-capped Himalayan mountains in Kashmir" loading="lazy" />
+              <span class="dest-tag">Mountains</span>
+              <span class="dest-price">From ₹18,999</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>Srinagar • Gulmarg • Pahalgam</span>
+                <span class="dest-rating">★ 4.9</span>
+              </div>
+              <h3>Kashmir</h3>
+              <p>Glide across mirror-still Dal Lake on a cedar shikara, ride the Gulmarg Gondola, and wake up in pine-scented alpine meadows.</p>
+              <button class="text-link js-filter-packages" data-target-dest="kashmir">
+                Explore Kashmir Packages <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Goa -->
+          <article class="dest-card" data-category="beaches" data-dest="goa">
+            <div class="dest-media">
+              <img src="assets/dest-goa.svg" alt="Golden sunset over palm-fringed beach and Arabian Sea in Goa" loading="lazy" />
+              <span class="dest-tag">Beaches</span>
+              <span class="dest-price">From ₹12,499</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>Palolem • Fontainhas • Dudhsagar</span>
+                <span class="dest-rating">★ 4.8</span>
+              </div>
+              <h3>Goa</h3>
+              <p>Unwind on sun-drenched Arabian Sea coves, stroll pastel Portuguese quarters in Panaji, and savor coastal spice-route cuisine.</p>
+              <button class="text-link js-filter-packages" data-target-dest="goa">
+                Explore Goa Packages <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Kerala -->
+          <article class="dest-card" data-category="backwaters" data-dest="kerala">
+            <div class="dest-media">
+              <img src="assets/dest-kerala.svg" alt="Traditional wooden kettuvallam houseboat on emerald Kerala backwaters" loading="lazy" />
+              <span class="dest-tag">Backwaters</span>
+              <span class="dest-price">From ₹16,499</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>Alleppey • Munnar • Kochi</span>
+                <span class="dest-rating">★ 4.9</span>
+              </div>
+              <h3>Kerala</h3>
+              <p>Drift along palm-lined lagoons aboard a private kettuvallam houseboat, hike misty Munnar tea estates, and experience Ayurveda.</p>
+              <button class="text-link js-filter-packages" data-target-dest="kerala">
+                Explore Kerala Packages <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Rajasthan -->
+          <article class="dest-card" data-category="heritage" data-dest="rajasthan">
+            <div class="dest-media">
+              <img src="assets/dest-rajasthan.svg" alt="Royal sandstone palace and desert dunes in Rajasthan at sunset" loading="lazy" />
+              <span class="dest-tag">Heritage</span>
+              <span class="dest-price">From ₹21,999</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>Jaipur • Udaipur • Jaisalmer</span>
+                <span class="dest-rating">★ 4.9</span>
+              </div>
+              <h3>Rajasthan</h3>
+              <p>Step inside hilltop forts, sunset lake palaces, vibrant bazaars, and starlit Thar Desert camps rich with royal Rajasthani hospitality.</p>
+              <button class="text-link js-filter-packages" data-target-dest="rajasthan">
+                Explore Rajasthan Packages <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Ladakh -->
+          <article class="dest-card" data-category="mountains" data-dest="ladakh">
+            <div class="dest-media">
+              <img src="assets/dest-ladakh.svg" alt="Turquoise Pangong Lake and dramatic Himalayan peaks in Ladakh" loading="lazy" />
+              <span class="dest-tag">Mountains</span>
+              <span class="dest-price">From ₹24,999</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>Leh • Nubra Valley • Pangong Tso</span>
+                <span class="dest-rating">★ 4.9</span>
+              </div>
+              <h3>Ladakh</h3>
+              <p>Cross dramatic high mountain passes, visit cliffside Buddhist monasteries, and camp beside the ever-changing blues of Pangong Lake.</p>
+              <button class="text-link js-filter-packages" data-target-dest="ladakh">
+                Explore Ladakh Packages <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Varanasi -->
+          <article class="dest-card" data-category="spiritual" data-dest="varanasi">
+            <div class="dest-media">
+              <img src="assets/dest-varanasi.svg" alt="Evening Ganga Aarti lamps and ancient sandstone ghats in Varanasi" loading="lazy" />
+              <span class="dest-tag">Spiritual</span>
+              <span class="dest-price">From ₹15,499</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>Varanasi • Agra • Jaipur</span>
+                <span class="dest-rating">★ 4.8</span>
+              </div>
+              <h3>Varanasi</h3>
+              <p>Witness luminous evening Ganga Aarti at Dashashwamedh Ghat, sunrise boat rides on the Ganges, and timeless temple heritage.</p>
+              <button class="text-link js-filter-packages" data-target-dest="varanasi">
+                Explore Varanasi Packages <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. POPULAR TOUR PACKAGES -->
+    <section class="section packages-section" id="packages">
+      <div class="container">
+        <div class="section-header header-row">
+          <div>
+            <span class="section-eyebrow">All-Inclusive Itineraries</span>
+            <h2 class="section-title">Popular Tour Packages</h2>
+            <p class="section-desc">
+              Handcrafted itineraries with boutique stays, private AC transfers, guided sightseeing, and zero hidden charges.
+            </p>
+          </div>
+          <div class="package-filter-wrap">
+            <label for="packageFilterSelect" class="sr-only">Filter packages by destination</label>
+            <select id="packageFilterSelect" class="select-control">
+              <option value="all">Show All Packages (6)</option>
+              <option value="kashmir">Kashmir</option>
+              <option value="rajasthan">Rajasthan</option>
+              <option value="kerala">Kerala</option>
+              <option value="goa">Goa</option>
+              <option value="ladakh">Ladakh</option>
+              <option value="varanasi">Varanasi &amp; Golden Triangle</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="packages-grid" id="packagesGrid">
+          <!-- Package 1 -->
+          <article class="pkg-card" data-pkg-dest="kashmir" data-pkg-duration="medium">
+            <div class="pkg-top">
+              <img src="assets/dest-kashmir.svg" alt="Kashmir Paradise Tour" loading="lazy" />
+              <span class="pkg-badge hot">Best Seller</span>
+              <span class="pkg-duration">6 Days / 5 Nights</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-region">Kashmir Valley</div>
+              <h3>Kashmir Heaven on Earth</h3>
+              <p class="pkg-route">Srinagar (2N) • Gulmarg (1N) • Pahalgam (2N)</p>
+              <ul class="pkg-inclusions">
+                <li>Deluxe Houseboat Stay</li>
+                <li>Shikara Ride on Dal Lake</li>
+                <li>Private Cab &amp; Breakfast</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-price">
+                  <span class="price-old">₹24,500</span>
+                  <strong>₹18,999</strong>
+                  <small>per person</small>
+                </div>
+                <div class="pkg-btns">
+                  <button class="btn btn-outline btn-sm js-open-itinerary" data-pkg-id="kashmir-heaven">Itinerary</button>
+                  <button class="btn btn-primary btn-sm js-book-pkg" data-pkg-name="Kashmir Heaven on Earth (6D/5N)">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Package 2 -->
+          <article class="pkg-card" data-pkg-dest="rajasthan" data-pkg-duration="long">
+            <div class="pkg-top">
+              <img src="assets/dest-rajasthan.svg" alt="Royal Rajasthan Heritage Trail" loading="lazy" />
+              <span class="pkg-badge">Royal Heritage</span>
+              <span class="pkg-duration">7 Days / 6 Nights</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-region">Rajasthan</div>
+              <h3>Royal Rajasthan Heritage Trail</h3>
+              <p class="pkg-route">Jaipur (2N) • Jodhpur (2N) • Udaipur (2N)</p>
+              <ul class="pkg-inclusions">
+                <li>Heritage Haveli Hotels</li>
+                <li>Amber Fort &amp; Lake Pichola</li>
+                <li>Private Chauffeur &amp; Guide</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-price">
+                  <span class="price-old">₹28,000</span>
+                  <strong>₹21,999</strong>
+                  <small>per person</small>
+                </div>
+                <div class="pkg-btns">
+                  <button class="btn btn-outline btn-sm js-open-itinerary" data-pkg-id="royal-rajasthan">Itinerary</button>
+                  <button class="btn btn-primary btn-sm js-book-pkg" data-pkg-name="Royal Rajasthan Heritage Trail (7D/6N)">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Package 3 -->
+          <article class="pkg-card" data-pkg-dest="kerala" data-pkg-duration="medium">
+            <div class="pkg-top">
+              <img src="assets/dest-kerala.svg" alt="Kerala Backwaters and Munnar Bliss" loading="lazy" />
+              <span class="pkg-badge nature">Couples Favorite</span>
+              <span class="pkg-duration">5 Days / 4 Nights</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-region">Kerala</div>
+              <h3>Kerala Backwaters &amp; Munnar</h3>
+              <p class="pkg-route">Kochi (1N) • Munnar (2N) • Alleppey Houseboat (1N)</p>
+              <ul class="pkg-inclusions">
+                <li>Private Luxury Houseboat</li>
+                <li>Tea Plantation Walk</li>
+                <li>All Meals on Houseboat</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-price">
+                  <span class="price-old">₹21,000</span>
+                  <strong>₹16,499</strong>
+                  <small>per person</small>
+                </div>
+                <div class="pkg-btns">
+                  <button class="btn btn-outline btn-sm js-open-itinerary" data-pkg-id="kerala-bliss">Itinerary</button>
+                  <button class="btn btn-primary btn-sm js-book-pkg" data-pkg-name="Kerala Backwaters & Munnar (5D/4N)">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Package 4 -->
+          <article class="pkg-card" data-pkg-dest="goa" data-pkg-duration="short">
+            <div class="pkg-top">
+              <img src="assets/dest-goa.svg" alt="Goa Sun Sand and Heritage Escape" loading="lazy" />
+              <span class="pkg-badge">Beach Escape</span>
+              <span class="pkg-duration">4 Days / 3 Nights</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-region">Goa</div>
+              <h3>Goa Sun, Sand &amp; Heritage</h3>
+              <p class="pkg-route">North Goa Beaches (2N) • South Goa &amp; Old Goa (1N)</p>
+              <ul class="pkg-inclusions">
+                <li>Boutique Beach Resort</li>
+                <li>Mandovi Sunset Cruise</li>
+                <li>Airport Transfers &amp; Breakfast</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-price">
+                  <span class="price-old">₹15,999</span>
+                  <strong>₹12,499</strong>
+                  <small>per person</small>
+                </div>
+                <div class="pkg-btns">
+                  <button class="btn btn-outline btn-sm js-open-itinerary" data-pkg-id="goa-escape">Itinerary</button>
+                  <button class="btn btn-primary btn-sm js-book-pkg" data-pkg-name="Goa Sun, Sand & Heritage (4D/3N)">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Package 5 -->
+          <article class="pkg-card" data-pkg-dest="ladakh" data-pkg-duration="long">
+            <div class="pkg-top">
+              <img src="assets/dest-ladakh.svg" alt="Ladakh Himalayan Expedition" loading="lazy" />
+              <span class="pkg-badge hot">Adventure</span>
+              <span class="pkg-duration">7 Days / 6 Nights</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-region">Ladakh</div>
+              <h3>Ladakh Himalayan Expedition</h3>
+              <p class="pkg-route">Leh (3N) • Nubra Valley (2N) • Pangong Tso (1N)</p>
+              <ul class="pkg-inclusions">
+                <li>Innova / SUV Mountain Fleet</li>
+                <li>Khardung La &amp; Pangong Camps</li>
+                <li>Inner Line Permits Included</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-price">
+                  <span class="price-old">₹31,000</span>
+                  <strong>₹24,999</strong>
+                  <small>per person</small>
+                </div>
+                <div class="pkg-btns">
+                  <button class="btn btn-outline btn-sm js-open-itinerary" data-pkg-id="ladakh-expedition">Itinerary</button>
+                  <button class="btn btn-primary btn-sm js-book-pkg" data-pkg-name="Ladakh Himalayan Expedition (7D/6N)">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Package 6 -->
+          <article class="pkg-card" data-pkg-dest="varanasi" data-pkg-duration="medium">
+            <div class="pkg-top">
+              <img src="assets/dest-varanasi.svg" alt="Golden Triangle with Varanasi Soul" loading="lazy" />
+              <span class="pkg-badge">Cultural</span>
+              <span class="pkg-duration">6 Days / 5 Nights</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-region">Delhi • Agra • Varanasi</div>
+              <h3>Taj &amp; Sacred Varanasi Soul</h3>
+              <p class="pkg-route">Delhi (1N) • Agra Taj Sunrise (2N) • Varanasi (2N)</p>
+              <ul class="pkg-inclusions">
+                <li>Sunrise Taj Mahal Guided Tour</li>
+                <li>Evening Ganga Aarti Boat</li>
+                <li>4-Star Stays &amp; Intercity Train</li>
+              </ul>
+              <div class="pkg-footer">
+                <div class="pkg-price">
+                  <span class="price-old">₹20,500</span>
+                  <strong>₹15,499</strong>
+                  <small>per person</small>
+                </div>
+                <div class="pkg-btns">
+                  <button class="btn btn-outline btn-sm js-open-itinerary" data-pkg-id="varanasi-taj">Itinerary</button>
+                  <button class="btn btn-primary btn-sm js-book-pkg" data-pkg-name="Taj & Sacred Varanasi Soul (6D/5N)">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (matches Navigation Bar item #4) -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-card-main">
+            <img src="assets/hero-india.svg" alt="Incredible India Heritage" loading="lazy" />
+            <div class="about-float-badge">
+              <strong>15+ Years</strong>
+              <span>Crafting bespoke Indian holidays</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">About Manjeet Tour &amp; Travel</span>
+          <h2 class="section-title">Local Roots. Effortless Journeys.</h2>
+          <p class="about-lead">
+            Founded with a passion for showing travelers the real warmth of Indian hospitality, Manjeet Tour &amp; Travel handles every detail — from trusted drivers and vetted heritage stays to hidden culinary stops.
+          </p>
+          <div class="pillars-grid">
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">✦</div>
+              <div>
+                <h4>Handpicked Stays</h4>
+                <p>Personally inspected boutique resorts, Dal Lake houseboats, and royal heritage havelis.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">✦</div>
+              <div>
+                <h4>Transparent Pricing</h4>
+                <p>Clear itemized quotes in INR with zero surprise add-ons or hidden local fees.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">✦</div>
+              <div>
+                <h4>Trusted Local Captains</h4>
+                <p>Experienced, English &amp; Hindi speaking chauffeurs and certified monument guides.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">✦</div>
+              <div>
+                <h4>24/7 Trip Concierge</h4>
+                <p>One dedicated WhatsApp &amp; phone coordinator from airport pickup until your return home.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CUSTOMER REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header header-row">
+          <div>
+            <span class="section-eyebrow">Traveler Stories</span>
+            <h2 class="section-title">Loved by 12,000+ Explorers</h2>
+            <p class="section-desc">Real feedback from families, couples, and solo adventurers who explored India with us.</p>
+          </div>
+          <div class="rating-summary">
+            <div class="rating-score">4.9</div>
+            <div>
+              <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+              <small>Based on 1,480+ verified trips</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-top">
+              <span class="stars" aria-label="5 stars">★★★★★</span>
+              <span class="review-trip">Kashmir • 6D/5N</span>
+            </div>
+            <p class="review-quote">
+              “Manjeet’s team made our family’s first Kashmir trip completely stress-free. The Nigeen Lake houseboat was spotless, our driver Tariq knew every scenic viewpoint, and even our Gulmarg Gondola slots were arranged ahead of time.”
+            </p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">AS</div>
+              <div>
+                <strong>Ananya &amp; Rohit Sharma</strong>
+                <small>Bengaluru • Traveled April 2026</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="stars" aria-label="5 stars">★★★★★</span>
+              <span class="review-trip">Rajasthan • 7D/6N</span>
+            </div>
+            <p class="review-quote">
+              “From the heritage haveli in Jaipur to watching sunset over Lake Pichola in Udaipur, every stay felt special. We appreciated the honest pricing and flexibility when we wanted extra time at local craft markets.”
+            </p>
+            <div class="reviewer">
+              <div class="avatar avatar-teal" aria-hidden="true">DK</div>
+              <div>
+                <strong>Devinder Kaur</strong>
+                <small>Chandigarh • Traveled February 2026</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="stars" aria-label="5 stars">★★★★★</span>
+              <span class="review-trip">Kerala • 5D/4N</span>
+            </div>
+            <p class="review-quote">
+              “Our honeymoon in Munnar and Alleppey was magical. Waking up on the private houseboat with fresh Kerala breakfast while gliding past coconut groves is a memory we will treasure forever.”
+            </p>
+            <div class="reviewer">
+              <div class="avatar avatar-gold" aria-hidden="true">PM</div>
+              <div>
+                <strong>Priya &amp; Siddharth Mehta</strong>
+                <small>Mumbai • Traveled January 2026</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & INQUIRY SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info-panel">
+          <span class="section-eyebrow">Start Planning</span>
+          <h2 class="section-title">Ready for Your Next Indian Adventure?</h2>
+          <p>
+            Share your dream destinations and dates — our travel specialists will send you a customized itinerary and quote within 2 hours.
+          </p>
+          <div class="contact-highlights">
+            <div class="contact-item">
+              <span class="ci-label">Call / WhatsApp</span>
+              <strong>+91 98110 45678</strong>
+            </div>
+            <div class="contact-item">
+              <span class="ci-label">Email Us</span>
+              <strong>hello@manjeettours.in</strong>
+            </div>
+            <div class="contact-item">
+              <span class="ci-label">Head Office</span>
+              <strong>M-42, Outer Circle, Connaught Place, New Delhi 110001</strong>
+            </div>
+            <div class="contact-item">
+              <span class="ci-label">Working Hours</span>
+              <strong>Mon – Sun: 9:00 AM – 9:00 PM IST</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form-card" id="contactForm">
+          <h3>Request a Custom Quote</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="leadName">Full Name</label>
+              <input type="text" id="leadName" name="name" placeholder="e.g., Aarav Patel" required />
+            </div>
+            <div class="form-group">
+              <label for="leadPhone">Phone / WhatsApp</label>
+              <input type="tel" id="leadPhone" name="phone" placeholder="+91 98XXX XXXXX" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="leadEmail">Email Address</label>
+              <input type="email" id="leadEmail" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="leadDestination">Preferred Destination</label>
+              <select id="leadDestination" name="destination">
+                <option value="Kashmir">Kashmir</option>
+                <option value="Goa">Goa</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Ladakh">Ladakh</option>
+                <option value="Varanasi & Golden Triangle">Varanasi &amp; Golden Triangle</option>
+                <option value="Custom Multi-State Tour">Custom Multi-State Tour</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="leadMessage">Trip Notes (Dates, Travelers, Hotel Preference)</label>
+            <textarea id="leadMessage" name="message" rows="3" placeholder="Tell us your travel dates, number of adults/kids, or special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send My Trip Inquiry</button>
+          <p class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER WITH CONTACT INFORMATION -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="34" height="34" fill="none">
+              <circle cx="18" cy="18" r="17" fill="#D97724" stroke="#F6BD60" stroke-width="1.5"/>
+              <path d="M9 24 L15.5 13 L20 19.5 L23 15 L27 24 Z" fill="#FFF8EC"/>
+              <circle cx="24" cy="11.5" r="2.2" fill="#F6BD60"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Manjeet</strong>
+            <small>Tour &amp; Travel</small>
+          </span>
+        </a>
+        <p>
+          Your trusted partner for curated cultural, mountain, beach, and luxury heritage journeys across Incredible India.
+        </p>
+        <div class="social-links" aria-label="Social Media">
+          <a href="#contact" aria-label="Instagram">Instagram</a>
+          <a href="#contact" aria-label="Facebook">Facebook</a>
+          <a href="#contact" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Tour Packages</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Top Destinations</h4>
+        <ul>
+          <li><a href="#packages" class="js-footer-dest" data-target-dest="kashmir">Kashmir Valley</a></li>
+          <li><a href="#packages" class="js-footer-dest" data-target-dest="goa">Goa Beaches</a></li>
+          <li><a href="#packages" class="js-footer-dest" data-target-dest="kerala">Kerala Backwaters</a></li>
+          <li><a href="#packages" class="js-footer-dest" data-target-dest="rajasthan">Royal Rajasthan</a></li>
+          <li><a href="#packages" class="js-footer-dest" data-target-dest="ladakh">Leh &amp; Ladakh</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Information</h4>
+        <ul class="footer-contact-list">
+          <li><strong>Address:</strong> M-42, Outer Circle, Connaught Place, New Delhi – 110001</li>
+          <li><strong>Phone:</strong> <a href="tel:+919811045678">+91 98110 45678</a></li>
+          <li><strong>Landline:</strong> <a href="tel:+911123418890">+91 11 2341 8890</a></li>
+          <li><strong>Email:</strong> <a href="mailto:hello@manjeettours.in">hello@manjeettours.in</a></li>
+          <li><strong>Hours:</strong> Daily, 9:00 AM – 9:00 PM IST</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Manjeet Tour &amp; Travel. All rights reserved.</p>
+        <p>Ministry of Tourism Approved Travel Partner • Crafted for Incredible India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ITINERARY & BOOKING MODAL -->
+  <div class="modal-backdrop" id="tripModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

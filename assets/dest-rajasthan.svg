@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="rSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B2333"/>
+      <stop offset="48%" stop-color="#D95D39"/>
+      <stop offset="100%" stop-color="#F6BD60"/>
+    </linearGradient>
+    <linearGradient id="rSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D98245"/>
+      <stop offset="100%" stop-color="#9E4A24"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#rSky)"/>
+  <circle cx="620" cy="175" r="56" fill="#FFE69A" opacity="0.88"/>
+  <!-- Aravalli Hills & Amber Fort Ramparts -->
+  <path d="M0 365 L140 285 L310 330 L490 265 L680 320 L800 280 L800 410 L0 410 Z" fill="#8C3F2B" opacity="0.65"/>
+  <!-- Palace / Hawa Mahal Style Facade -->
+  <g transform="translate(290,360)" fill="#C9643B">
+    <rect x="-175" y="-120" width="350" height="125" fill="#B8532F"/>
+    <rect x="-145" y="-155" width="290" height="40" fill="#CE6D42"/>
+    <rect x="-95" y="-185" width="190" height="35" fill="#DF8252"/>
+    <!-- Domes & Chhatris -->
+    <path d="M-140 -155 Q-120 -195 -100 -155 Z" fill="#F2B880"/>
+    <path d="M100 -155 Q120 -195 140 -155 Z" fill="#F2B880"/>
+    <path d="M-32 -185 Q0 -238 32 -185 Z" fill="#F6BD60"/>
+    <path d="M-82 -185 Q-62 -218 -42 -185 Z" fill="#F2B880"/>
+    <path d="M42 -185 Q62 -218 82 -185 Z" fill="#F2B880"/>
+    <!-- Jharokha Windows -->
+    <g fill="#5B2333">
+      <path d="M-125 -85 Q-112 -102 -99 -85 L-99 -60 L-125 -60 Z"/>
+      <path d="M-70 -85 Q-57 -102 -44 -85 L-44 -60 L-70 -60 Z"/>
+      <path d="M-13 -85 Q0 -102 13 -85 L13 -60 L-13 -60 Z"/>
+      <path d="M44 -85 Q57 -102 70 -85 L70 -60 L44 -60 Z"/>
+      <path d="M99 -85 Q112 -102 125 -85 L125 -60 L99 -60 Z"/>
+      <path d="M-65 -140 Q-52 -154 -39 -140 L-39 -122 L-65 -122 Z"/>
+      <path d="M-13 -140 Q0 -154 13 -140 L13 -122 L-13 -122 Z"/>
+      <path d="M39 -140 Q52 -154 65 -140 L65 -122 L39 -122 Z"/>
+    </g>
+  </g>
+  <!-- Desert Dunes -->
+  <path d="M0 390 Q240 345 480 398 T800 375 L800 560 L0 560 Z" fill="url(#rSand)"/>
+  <path d="M0 455 Q310 410 610 470 T800 445 L800 560 L0 560 Z" fill="#7D351A"/>
+  <!-- Camel Caravan Silhouette -->
+  <g transform="translate(560,425)" fill="#2D1510">
+    <ellipse cx="0" cy="0" rx="18" ry="11"/>
+    <path d="M12 -4 Q24 -20 26 -24 L34 -22 Q28 -6 18 4 Z"/>
+    <line x1="-10" y1="8" x2="-12" y2="28" stroke="#2D1510" stroke-width="3.5"/>
+    <line x1="-2" y1="8" x2="-1" y2="28" stroke="#2D1510" stroke-width="3.5"/>
+    <line x1="8" y1="8" x2="10" y2="28" stroke="#2D1510" stroke-width="3.5"/>
+    <line x1="14" y1="8" x2="17" y2="28" stroke="#2D1510" stroke-width="3.5"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="kSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3C58"/>
+      <stop offset="52%" stop-color="#6B8EAE"/>
+      <stop offset="100%" stop-color="#F7C59F"/>
+    </linearGradient>
+    <linearGradient id="kWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#769AB6"/>
+      <stop offset="55%" stop-color="#2E5470"/>
+      <stop offset="100%" stop-color="#142C3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#kSky)"/>
+  <circle cx="585" cy="175" r="46" fill="#FFE6B8" opacity="0.85"/>
+  <!-- Snow-capped Himalayas -->
+  <path d="M0 320 L110 190 L215 265 L340 140 L470 250 L600 155 L720 235 L800 195 L800 340 L0 340 Z" fill="#46637F"/>
+  <path d="M110 190 L155 245 L110 232 L72 252 Z" fill="#F8FAFC"/>
+  <path d="M340 140 L398 208 L352 195 L322 214 L290 200 Z" fill="#FFFFFF"/>
+  <path d="M600 155 L650 212 L610 198 L560 212 Z" fill="#F8FAFC"/>
+  <!-- Pine Forehills -->
+  <path d="M0 340 Q180 285 380 325 T800 305 L800 355 L0 355 Z" fill="#1C3D42"/>
+  <!-- Dal Lake -->
+  <rect x="0" y="345" width="800" height="215" fill="url(#kWater)"/>
+  <!-- Mountain Reflection -->
+  <path d="M240 345 L340 435 L440 345 Z" fill="#FFFFFF" opacity="0.12"/>
+  <path d="M510 345 L600 420 L690 345 Z" fill="#FFFFFF" opacity="0.1"/>
+  <!-- Wooden Houseboat -->
+  <g transform="translate(80,322)">
+    <rect x="0" y="0" width="160" height="24" rx="4" fill="#3B2314"/>
+    <rect x="18" y="-26" width="120" height="26" fill="#5D3A22"/>
+    <polygon points="10,-26 146,-26 132,-40 24,-40" fill="#2C1A0E"/>
+    <rect x="34" y="-18" width="16" height="12" fill="#FFD166"/>
+    <rect x="64" y="-18" width="16" height="12" fill="#FFD166"/>
+    <rect x="94" y="-18" width="16" height="12" fill="#FFD166"/>
+  </g>
+  <!-- Shikara Boat -->
+  <g transform="translate(360,432)">
+    <path d="M-85 0 Q0 24 95 -4 L70 16 Q0 30 -62 14 Z" fill="#8C2F1B"/>
+    <path d="M-32 4 L-26 -24 L36 -24 L42 4 Z" fill="#E8A838"/>
+    <path d="M-36 -24 Q5 -36 44 -24 Z" fill="#D64933"/>
+    <line x1="-10" y1="-24" x2="-10" y2="4" stroke="#FFF8EB" stroke-width="2"/>
+    <line x1="18" y1="-24" x2="18" y2="4" stroke="#FFF8EB" stroke-width="2"/>
+    <circle cx="-55" cy="-6" r="5" fill="#1B2021"/>
+    <path d="M-55 -1 L-68 18" stroke="#1B2021" stroke-width="3"/>
+  </g>
+  <!-- Ripples -->
+  <g stroke="#F8FAFC" stroke-width="1.5" opacity="0.28">
+    <line x1="280" y1="468" x2="460" y2="468"/>
+    <line x1="315" y1="484" x2="445" y2="484"/>
+    <line x1="540" y1="410" x2="640" y2="410"/>
+  </g>
+</svg>

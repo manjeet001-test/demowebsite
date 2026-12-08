@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="lSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E3B6E"/>
+      <stop offset="62%" stop-color="#3F88C5"/>
+      <stop offset="100%" stop-color="#A8DADC"/>
+    </linearGradient>
+    <linearGradient id="lLake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D9A9F"/>
+      <stop offset="60%" stop-color="#0F6C7A"/>
+      <stop offset="100%" stop-color="#083D47"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#lSky)"/>
+  <!-- High Altitude Sun & Clouds -->
+  <ellipse cx="190" cy="115" rx="95" ry="18" fill="#FFFFFF" opacity="0.55"/>
+  <ellipse cx="620" cy="95" rx="115" ry="20" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Barren & Snow Dusted Ladakh Mountains -->
+  <path d="M0 325 L145 185 L285 265 L440 155 L585 255 L710 175 L800 235 L800 345 L0 345 Z" fill="#8D6E53"/>
+  <path d="M145 185 L185 232 L145 218 L112 235 Z" fill="#F8FAFC"/>
+  <path d="M440 155 L495 215 L445 200 L398 218 Z" fill="#FFFFFF"/>
+  <path d="M710 175 L752 218 L710 205 L675 220 Z" fill="#F8FAFC"/>
+  <!-- Pangong Tso Turquoise Lake -->
+  <rect x="0" y="335" width="800" height="225" fill="url(#lLake)"/>
+  <!-- Prayer Flags -->
+  <path d="M40 390 Q240 435 450 385" fill="none" stroke="#1B2021" stroke-width="2"/>
+  <g>
+    <rect x="75" y="398" width="22" height="16" fill="#2563EB"/>
+    <rect x="112" y="405" width="22" height="16" fill="#F8FAFC"/>
+    <rect x="149" y="409" width="22" height="16" fill="#DC2626"/>
+    <rect x="186" y="411" width="22" height="16" fill="#16A34A"/>
+    <rect x="223" y="410" width="22" height="16" fill="#EAB308"/>
+    <rect x="260" y="408" width="22" height="16" fill="#2563EB"/>
+    <rect x="297" y="404" width="22" height="16" fill="#F8FAFC"/>
+    <rect x="334" y="399" width="22" height="16" fill="#DC2626"/>
+  </g>
+  <!-- Pebbled Shore -->
+  <path d="M0 485 Q320 460 640 500 T800 490 L800 560 L0 560 Z" fill="#B6997A"/>
+</svg>

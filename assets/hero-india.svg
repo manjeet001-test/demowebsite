@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13293D"/>
+      <stop offset="38%" stop-color="#294C60"/>
+      <stop offset="72%" stop-color="#D97724"/>
+      <stop offset="100%" stop-color="#F6BD60"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#FFF1C1" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#F6BD60" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D97724" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#274E5B"/>
+      <stop offset="50%" stop-color="#14323D"/>
+      <stop offset="100%" stop-color="#0B1E26"/>
+    </linearGradient>
+    <linearGradient id="tajMarble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8EC"/>
+      <stop offset="65%" stop-color="#F2DEC0"/>
+      <stop offset="100%" stop-color="#D7B48B"/>
+    </linearGradient>
+    <linearGradient id="tajShadow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFC29D"/>
+      <stop offset="100%" stop-color="#B38963"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="820" fill="url(#sky)"/>
+  <rect width="1440" height="820" fill="url(#sunGlow)"/>
+  <circle cx="720" cy="495" r="95" fill="#FFE7A0" opacity="0.72"/>
+
+  <!-- Distant Himalayan & Aravalli Ridges -->
+  <path d="M0 540 L160 470 L310 510 L480 455 L640 505 L820 462 L980 510 L1180 460 L1340 495 L1440 470 L1440 580 L0 580 Z" fill="#3B3A4A" opacity="0.45"/>
+  <path d="M0 555 L210 505 L410 540 L600 498 L790 535 L1030 495 L1250 532 L1440 505 L1440 580 L0 580 Z" fill="#25343F" opacity="0.55"/>
+
+  <!-- Taj Mahal Silhouette & Architectural Details -->
+  <g transform="translate(720,565)">
+    <!-- Plinth -->
+    <rect x="-290" y="-12" width="580" height="22" rx="2" fill="#E8CFB0"/>
+    <rect x="-290" y="6" width="580" height="6" fill="#B58D66"/>
+
+    <!-- Outer Minarets -->
+    <g fill="url(#tajMarble)">
+      <polygon points="-255,-12 -249,-150 -239,-150 -233,-12"/>
+      <rect x="-252" y="-108" width="16" height="4" fill="#B58D66"/>
+      <rect x="-251" y="-62" width="14" height="4" fill="#B58D66"/>
+      <ellipse cx="-244" cy="-156" rx="7" ry="8"/>
+      <line x1="-244" y1="-164" x2="-244" y2="-176" stroke="#D97724" stroke-width="2"/>
+
+      <polygon points="233,-12 239,-150 249,-150 255,-12"/>
+      <rect x="236" y="-108" width="16" height="4" fill="#B58D66"/>
+      <rect x="237" y="-62" width="14" height="4" fill="#B58D66"/>
+      <ellipse cx="244" cy="-156" rx="7" ry="8"/>
+      <line x1="244" y1="-164" x2="244" y2="-176" stroke="#D97724" stroke-width="2"/>
+    </g>
+
+    <!-- Inner Minarets -->
+    <g fill="url(#tajShadow)" opacity="0.92">
+      <polygon points="-182,-12 -178,-118 -170,-118 -166,-12"/>
+      <ellipse cx="-174" cy="-123" rx="5" ry="6"/>
+      <polygon points="166,-12 170,-118 178,-118 182,-12"/>
+      <ellipse cx="174" cy="-123" rx="5" ry="6"/>
+    </g>
+
+    <!-- Main Mausoleum Body -->
+    <rect x="-126" y="-114" width="252" height="102" fill="url(#tajMarble)"/>
+    <rect x="-54" y="-134" width="108" height="122" fill="url(#tajMarble)"/>
+    <!-- Side Chhatris -->
+    <path d="M-92 -114 L-92 -140 Q-74 -158 -56 -140 L-56 -114 Z" fill="url(#tajMarble)"/>
+    <path d="M56 -114 L56 -140 Q74 -158 92 -140 L92 -114 Z" fill="url(#tajMarble)"/>
+    <!-- Central Onion Dome -->
+    <rect x="-42" y="-154" width="84" height="22" fill="url(#tajShadow)"/>
+    <path d="M-46 -154 C-54 -195 -28 -226 0 -244 C28 -226 54 -195 46 -154 Z" fill="url(#tajMarble)"/>
+    <line x1="0" y1="-244" x2="0" y2="-272" stroke="#F6BD60" stroke-width="3"/>
+    <circle cx="0" cy="-254" r="3.5" fill="#F6BD60"/>
+    <!-- Central Archway (Iwan) -->
+    <path d="M-34 -12 L-34 -88 Q0 -122 34 -88 L34 -12 Z" fill="#9E7756"/>
+    <path d="M-22 -12 L-22 -72 Q0 -96 22 -72 L22 -12 Z" fill="#5D4230"/>
+    <!-- Side Arches -->
+    <path d="M-106 -12 L-106 -52 Q-90 -68 -74 -52 L-74 -12 Z" fill="#9E7756"/>
+    <path d="M-106 -64 L-106 -92 Q-90 -106 -74 -92 L-74 -64 Z" fill="#9E7756"/>
+    <path d="M74 -12 L74 -52 Q90 -68 106 -52 L106 -12 Z" fill="#9E7756"/>
+    <path d="M74 -64 L74 -92 Q90 -106 106 -92 L106 -64 Z" fill="#9E7756"/>
+  </g>
+
+  <!-- Gardens & Reflecting Pool -->
+  <rect x="0" y="565" width="1440" height="255" fill="#0F2A2E"/>
+  <!-- Cypress Trees Left & Right -->
+  <g fill="#0A1E21">
+    <ellipse cx="370" cy="560" rx="18" ry="44"/>
+    <ellipse cx="445" cy="562" rx="16" ry="38"/>
+    <ellipse cx="520" cy="565" rx="14" ry="32"/>
+    <ellipse cx="920" cy="565" rx="14" ry="32"/>
+    <ellipse cx="995" cy="562" rx="16" ry="38"/>
+    <ellipse cx="1070" cy="560" rx="18" ry="44"/>
+  </g>
+
+  <!-- Central Reflecting Pool -->
+  <polygon points="620,572 820,572 950,820 490,820" fill="url(#water)"/>
+  <polygon points="620,572 820,572 830,582 610,582" fill="#D9B382" opacity="0.45"/>
+  <!-- Soft Sun & Taj Reflection -->
+  <ellipse cx="720" cy="690" rx="34" ry="78" fill="#F6BD60" opacity="0.22"/>
+  <path d="M675 588 L765 588 L745 700 L695 700 Z" fill="#FFF1C1" opacity="0.14"/>
+  <g stroke="#F6BD60" stroke-width="1.5" opacity="0.3">
+    <line x1="680" y1="620" x2="760" y2="620"/>
+    <line x1="665" y1="655" x2="775" y2="655"/>
+    <line x1="650" y1="695" x2="790" y2="695"/>
+    <line x1="635" y1="740" x2="805" y2="740"/>
+  </g>
+
+  <!-- Birds in Golden Sky -->
+  <g fill="none" stroke="#2D232E" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <path d="M430 270 Q442 260 452 270 Q462 260 474 270"/>
+    <path d="M490 245 Q498 238 506 245 Q514 238 522 245"/>
+    <path d="M980 285 Q990 276 1000 285 Q1010 276 1020 285"/>
+  </g>
+</svg>

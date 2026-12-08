@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="keSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E5245"/>
+      <stop offset="55%" stop-color="#569B7B"/>
+      <stop offset="100%" stop-color="#F3D999"/>
+    </linearGradient>
+    <linearGradient id="keWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D7868"/>
+      <stop offset="55%" stop-color="#174D43"/>
+      <stop offset="100%" stop-color="#0B2E28"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#keSky)"/>
+  <circle cx="220" cy="195" r="44" fill="#FFF3C4" opacity="0.8"/>
+  <!-- Lush Western Ghats & Coconut Grove -->
+  <path d="M0 300 Q180 230 390 275 T800 255 L800 325 L0 325 Z" fill="#174737"/>
+  <!-- Emerald Backwaters -->
+  <rect x="0" y="315" width="800" height="245" fill="url(#keWater)"/>
+  <!-- Shoreline Palms -->
+  <g fill="#0E3026">
+    <path d="M55 335 Q85 230 120 140 L130 144 Q100 235 72 335 Z"/>
+    <path d="M124 142 Q75 120 45 150 Q88 140 124 142 Z"/>
+    <path d="M124 142 Q128 90 165 82 Q144 115 124 142 Z"/>
+    <path d="M124 142 Q175 122 200 155 Q162 142 124 142 Z"/>
+    <path d="M710 340 Q690 245 660 160 L670 158 Q702 245 725 340 Z"/>
+    <path d="M665 160 Q620 140 595 170 Q632 158 665 160 Z"/>
+    <path d="M665 160 Q672 110 710 105 Q685 135 665 160 Z"/>
+    <path d="M665 160 Q715 142 745 175 Q704 162 665 160 Z"/>
+  </g>
+  <!-- Kettuvallam Kerala Houseboat -->
+  <g transform="translate(410,395)">
+    <path d="M-140 15 Q0 42 145 10 L115 36 Q0 52 -115 34 Z" fill="#4A2D18"/>
+    <path d="M-92 16 C-88 -38 78 -38 82 14 Z" fill="#C99A5B"/>
+    <path d="M-72 16 C-68 -24 58 -24 62 15 Z" fill="#A6763C"/>
+    <rect x="-42" y="-6" width="22" height="16" rx="2" fill="#FFE69A"/>
+    <rect x="-6" y="-6" width="22" height="16" rx="2" fill="#FFE69A"/>
+    <rect x="30" y="-6" width="22" height="16" rx="2" fill="#FFE69A"/>
+    <circle cx="-112" cy="8" r="4" fill="#FFD166"/>
+  </g>
+  <!-- Water Ripples -->
+  <g stroke="#A7E3C6" stroke-width="1.5" opacity="0.28">
+    <line x1="250" y1="455" x2="540" y2="455"/>
+    <line x1="300" y1="478" x2="505" y2="478"/>
+    <line x1="160" y1="365" x2="265" y2="365"/>
+  </g>
+</svg>

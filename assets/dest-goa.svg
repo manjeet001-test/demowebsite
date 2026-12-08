@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D225A"/>
+      <stop offset="45%" stop-color="#C8553D"/>
+      <stop offset="85%" stop-color="#F28F3B"/>
+      <stop offset="100%" stop-color="#FFD166"/>
+    </linearGradient>
+    <linearGradient id="gSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F28F3B"/>
+      <stop offset="35%" stop-color="#1E6B7B"/>
+      <stop offset="100%" stop-color="#0E3B46"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#gSky)"/>
+  <circle cx="460" cy="285" r="68" fill="#FFE69A"/>
+  <!-- Arabian Sea -->
+  <rect x="0" y="305" width="800" height="145" fill="url(#gSea)"/>
+  <ellipse cx="460" cy="360" rx="85" ry="26" fill="#FFD166" opacity="0.35"/>
+  <!-- Golden Beach Curve -->
+  <path d="M0 405 Q290 385 520 435 T800 450 L800 560 L0 560 Z" fill="#E8B87D"/>
+  <path d="M0 405 Q290 385 520 435 T800 450" fill="none" stroke="#FFF4E0" stroke-width="5" opacity="0.7"/>
+  <!-- Swaying Coconut Palms -->
+  <g fill="#162229">
+    <path d="M90 560 Q115 390 185 210 L198 214 Q138 395 118 560 Z"/>
+    <path d="M188 212 Q125 180 75 220 Q135 204 188 212 Z"/>
+    <path d="M188 212 Q165 145 215 115 Q200 170 188 212 Z"/>
+    <path d="M188 212 Q245 160 295 190 Q240 192 188 212 Z"/>
+    <path d="M188 212 Q255 210 278 262 Q232 232 188 212 Z"/>
+    <path d="M188 212 Q130 225 102 275 Q148 242 188 212 Z"/>
+
+    <path d="M685 560 Q670 420 625 270 L637 268 Q686 420 710 560 Z"/>
+    <path d="M630 270 Q575 245 535 280 Q585 266 630 270 Z"/>
+    <path d="M630 270 Q625 205 675 190 Q652 232 630 270 Z"/>
+    <path d="M630 270 Q690 230 735 268 Q680 258 630 270 Z"/>
+    <path d="M630 270 Q685 285 702 332 Q664 298 630 270 Z"/>
+  </g>
+  <!-- Beach Cabana -->
+  <g transform="translate(260,465)">
+    <line x1="-28" y1="0" x2="-28" y2="38" stroke="#5A351E" stroke-width="4"/>
+    <line x1="28" y1="0" x2="28" y2="38" stroke="#5A351E" stroke-width="4"/>
+    <polygon points="-44,2 0,-28 44,2" fill="#C8553D"/>
+    <circle cx="0" cy="-6" r="6" fill="#FFD166"/>
+  </g>
+</svg>
